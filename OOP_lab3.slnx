@@ -3,6 +3,8 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
+  <Project Path="MathfuncsApp/MathfuncsApp.vcxproj" Id="21b18f27-b90a-4b47-9b69-4cd1a089346b" />
+  <Project Path="Mathfuncsdll/Mathfuncsdll.vcxproj" Id="4dcac680-4808-4168-9f0b-26c72aa059c6" />
   <Project Path="MoneyApp/MoneyApp.vcxproj" Id="1f0fc889-428e-4edd-9311-51b7b2dddb21">
     <BuildDependency Project="MoneyLibrary/MoneyLibrary.vcxproj" />
   </Project>
