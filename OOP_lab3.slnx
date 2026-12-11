@@ -3,5 +3,9 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="OOP_lab3/OOP_lab3.vcxproj" />
+  <Project Path="MoneyApp/MoneyApp.vcxproj" Id="1f0fc889-428e-4edd-9311-51b7b2dddb21">
+    <BuildDependency Project="MoneyLibrary/MoneyLibrary.vcxproj" />
+  </Project>
+  <Project Path="MoneyLibrary/MoneyLibrary.vcxproj" Id="396812f9-000d-41af-8ac9-b87e6170a072" />
+  <Project Path="OOP_lab3/OOP_lab3.vcxproj" Id="83b4dfe2-a2eb-4d0a-9ac1-afe059fc2c03" />
 </Solution>

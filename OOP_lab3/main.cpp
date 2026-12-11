@@ -208,8 +208,8 @@ int main()
 {
     try
     {
-        cout << "LABORATORY WORK 3\n";
-        cout << "Class Money\n\n";
+        cout << "LABORATORY WORK 4\n";
+        cout << "Operator overloading - Money\n\n";
 
         Money a;
         Money b(100);
